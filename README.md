@@ -42,7 +42,6 @@ flowchart TD
 
 The browser can produce an extractive report with Node.js alone. Python adds local passage ranking. Ollama, Groq or a configured endpoint can draft and review findings. See the [component map and failure paths](docs/architecture.md).
 
-
 ## Run from a fresh clone
 
 Install Git and [Node.js](https://nodejs.org/) 22 or newer with npm. Use
@@ -95,7 +94,7 @@ Start FinSight and select **Local**. For another model, pull its exact tag
 and set LOCAL_MODEL to that tag. If the connection fails, check that Ollama
 is running locally and the tag appears in `ollama list`.
 
-## License and data
+## Sources and privacy
 
 FinSight is distributed under the [MIT license](LICENSE). See
 [Data sources and attribution](DATA_SOURCES.md) for benchmark provenance,
@@ -180,19 +179,13 @@ Each successful model analysis uses two calls to the same provider. The second r
 - A high citation score indicates word overlap. Verify the company, period, currency and scale in the original source.
 - Headline-only results lack article context. The same provider drafts and reviews, so errors can survive both passes.
 - The workspace is temporary. Refreshing clears documents. The exported file includes source excerpts.
-- The retrieval benchmark has only 12 synthetic cases. It cannot establish accuracy on real filings.
+- The original and expanded retrieval tests use synthetic documents. They cannot establish accuracy on real filings.
 
 ## Testing
 
 Run `npm run build` before `npm test`. With the Python environment active, run `python -m unittest test_backend` and `python benchmark.py`. The [CI workflow](.github/workflows/checks.yml) runs the build and test suites. The embedding benchmark runs separately.
 
-On 9 December 2026, a browser check downloaded and reopened the Evidence-only Orchid report and confirmed two source cards and both revenue figures. This was a one-time check.
-
-## Release checks · 8 December 2026
-
-All 17 JavaScript tests and 3 Python tests passed locally. A live Federal Reserve release returned 1,308 characters of extracted text. In a separate two-document test using fictional Orchid data, the FastAPI service ranked the revenue passage first. Local Llama 3 completed the draft and review passes and reported a 20% increase from $35 million to $42 million with four supporting points.
-
-The first integrated run encountered an Ollama server error during review. The final run passed after adding one bounded retry for local server errors. Paid providers were tested with simulated responses. Automated tests checked the exported HTML content. That run did not check download completion.
+For a manual export check, run the Orchid example in **Evidence only**, download the report and reopen it offline. Check the amounts and follow each citation to its excerpt. Automated tests cover report contents. Provider tests use simulated responses.
 
 ## Release plan
 
@@ -210,4 +203,4 @@ Run `npm run hooks:install` once per clone to set this repository's Git hooks di
 
 Keep personal notes in `scratch/` and add local exclusions to `.git/info/exclude`. Use dummy values in `.env.example`. The scanner flags common credential formats in tracked text files. It cannot detect every secret.
 
-Local builds need no hosting configuration. For an existing hosted project, keep its project-specific `.openai/hosting.json` outside version control. The build copies it into `dist` when present.
+Run `npm run build` for a portable worker. It removes any previous copy of the hosting configuration from `dist`. For an existing hosted project, keep `.openai/hosting.json` local and run `npm run build:hosted` to include it in the output.

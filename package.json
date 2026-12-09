@@ -1,0 +1,14 @@
+{
+  "name": "finsight-research",
+  "version": "0.4.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js",
+    "start": "node serve.js",
+    "check:repo": "node scripts/check-index.js",
+    "hooks:install": "git config --local core.hooksPath .githooks"
+  },
+  "engines": { "node": ">=22" }
+}

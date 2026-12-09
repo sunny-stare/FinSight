@@ -1,0 +1,9 @@
+dataset,method,n,top1,top3,mrr,absent,empty_on_absent
+original-v1,keyword,12,5,5,0.416667,0,0
+original-v1,BM25,12,7,10,0.711806,0,0
+original-v1,BGE,12,10,12,0.902778,0,0
+original-v1,hybrid,12,10,11,0.881944,0,0
+contrast-v1,keyword,48,21,30,0.538889,8,8
+contrast-v1,BM25,48,23,33,0.630053,8,0
+contrast-v1,BGE,48,25,40,0.683532,8,0
+contrast-v1,hybrid,48,28,43,0.735069,8,0

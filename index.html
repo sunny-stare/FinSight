@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FinSight · Research</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body><header><strong><i></i>FinSight</strong><button id="new">＋ New workspace</button></header>
+<main><form id="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="q" aria-label="Search financial news" placeholder="Enter a topic or ask a question" maxlength="120" required autofocus><button class="primary">Search</button></form>
+<p id="status" role="status"></p>
+<section hidden id="results"><div class="row"><h1>Choose sources</h1><button id="settings">Workspace settings</button></div>
+<p id="scope"></p><div id="list"></div><div class="row dock"><span id="count"></span><button id="analyze" class="primary" disabled>Analyze selected</button></div></section>
+<section id="output" hidden><div class="row"><h1>Analysis</h1><button id="export">Export report</button></div><p id="notice"></p><div id="answer"></div></section>
+</main>
+<dialog id="modal"><div class="row"><h1 id="heading">New workspace</h1><button id="close" aria-label="Close">×</button></div>
+<form id="setup"><label>Analysis model<select id="mode"><option value="local">Local model · Ollama</option><option value="cloud">FinSight Cloud · our model</option><option value="key">Personal API key · Groq</option><option value="extract">Evidence only · no model</option></select></label>
+<p id="hint"></p><label id="keybox" hidden>Groq API key<input id="key" type="password" autocomplete="off" maxlength="256"></label>
+<h2>Source ingestion</h2><p>Search live headlines and your own documents. Paste full text for deeper analysis. Documents stay in this tab until you analyze them.</p>
+<details><summary>Import a publisher URL</summary><p>Supports direct pages at www.sec.gov, www.federalreserve.gov, www.apple.com, blogs.microsoft.com and nvidianews.nvidia.com.</p><label>HTTPS URL<input id="url" maxlength="2048"></label><button type="button" id="import">Import text</button></details>
+<label>Article title<input id="name" maxlength="150"></label><label>Article text<textarea id="body" rows="4" maxlength="60000"></textarea></label>
+<button type="button" id="add">＋ Add document</button><div id="docs"></div><p id="error" role="alert"></p><button class="primary" id="save">Create workspace</button></form></dialog></body></html>

@@ -1,0 +1,534 @@
+{
+  "documents": [
+    {
+      "id": "d30",
+      "text": "Kestrel | 2025 | Interest Expense: $104 million."
+    },
+    {
+      "id": "d24",
+      "text": "In 2025, Kestrel recorded $86 million in cash dividends."
+    },
+    {
+      "id": "d25",
+      "text": "Orchid reported interest expense of $89 million in 2024."
+    },
+    {
+      "id": "d11",
+      "text": "In 2024, Kestrel recorded $47 million in net income."
+    },
+    {
+      "id": "d22",
+      "text": "Linden | 2025 | Cash Dividends: $80 million."
+    },
+    {
+      "id": "d10",
+      "text": "Linden reported net income of $44 million in 2025."
+    },
+    {
+      "id": "d31",
+      "text": "In 2024, Orchid recorded $107 million in inventory."
+    },
+    {
+      "id": "d40",
+      "text": "Linden | 2025 | Operating Cash Flow: $134 million."
+    },
+    {
+      "id": "d13",
+      "text": "In 2024, Orchid recorded $53 million in capital expenditure."
+    },
+    {
+      "id": "d04",
+      "text": "Linden | 2025 | Revenue: $26 million."
+    },
+    {
+      "id": "d36",
+      "text": "Kestrel reported inventory of $122 million in 2025."
+    },
+    {
+      "id": "d05",
+      "text": "Kestrel reported revenue of $29 million in 2024."
+    },
+    {
+      "id": "d44",
+      "text": "In 2025, Orchid recorded $146 million in long-term debt."
+    },
+    {
+      "id": "d27",
+      "text": "Linden | 2024 | Interest Expense: $95 million."
+    },
+    {
+      "id": "d12",
+      "text": "Kestrel | 2025 | Net Income: $50 million."
+    },
+    {
+      "id": "d34",
+      "text": "In 2025, Linden recorded $116 million in inventory."
+    },
+    {
+      "id": "d29",
+      "text": "In 2024, Kestrel recorded $101 million in interest expense."
+    },
+    {
+      "id": "d42",
+      "text": "In 2025, Kestrel recorded $140 million in operating cash flow."
+    },
+    {
+      "id": "d19",
+      "text": "Orchid | 2024 | Cash Dividends: $71 million."
+    },
+    {
+      "id": "d32",
+      "text": "Orchid | 2025 | Inventory: $110 million."
+    },
+    {
+      "id": "d47",
+      "text": "In 2024, Kestrel recorded $155 million in long-term debt."
+    },
+    {
+      "id": "d33",
+      "text": "Linden reported inventory of $113 million in 2024."
+    },
+    {
+      "id": "d37",
+      "text": "Orchid | 2024 | Operating Cash Flow: $125 million."
+    },
+    {
+      "id": "d26",
+      "text": "In 2025, Orchid recorded $92 million in interest expense."
+    },
+    {
+      "id": "d21",
+      "text": "In 2024, Linden recorded $77 million in cash dividends."
+    },
+    {
+      "id": "d23",
+      "text": "Kestrel reported cash dividends of $83 million in 2024."
+    },
+    {
+      "id": "d48",
+      "text": "Kestrel | 2025 | Long-Term Debt: $158 million."
+    },
+    {
+      "id": "d45",
+      "text": "Linden | 2024 | Long-Term Debt: $149 million."
+    },
+    {
+      "id": "d01",
+      "text": "Orchid | 2024 | Revenue: $17 million."
+    },
+    {
+      "id": "d20",
+      "text": "Orchid reported cash dividends of $74 million in 2025."
+    },
+    {
+      "id": "d17",
+      "text": "Kestrel | 2024 | Capital Expenditure: $65 million."
+    },
+    {
+      "id": "d43",
+      "text": "Orchid reported long-term debt of $143 million in 2024."
+    },
+    {
+      "id": "d14",
+      "text": "Orchid | 2025 | Capital Expenditure: $56 million."
+    },
+    {
+      "id": "d39",
+      "text": "In 2024, Linden recorded $131 million in operating cash flow."
+    },
+    {
+      "id": "d46",
+      "text": "Linden reported long-term debt of $152 million in 2025."
+    },
+    {
+      "id": "d03",
+      "text": "In 2024, Linden recorded $23 million in revenue."
+    },
+    {
+      "id": "d28",
+      "text": "Linden reported interest expense of $98 million in 2025."
+    },
+    {
+      "id": "d38",
+      "text": "Orchid reported operating cash flow of $128 million in 2025."
+    },
+    {
+      "id": "d06",
+      "text": "In 2025, Kestrel recorded $32 million in revenue."
+    },
+    {
+      "id": "d35",
+      "text": "Kestrel | 2024 | Inventory: $119 million."
+    },
+    {
+      "id": "d07",
+      "text": "Orchid reported net income of $35 million in 2024."
+    },
+    {
+      "id": "d09",
+      "text": "Linden | 2024 | Net Income: $41 million."
+    },
+    {
+      "id": "d15",
+      "text": "Linden reported capital expenditure of $59 million in 2024."
+    },
+    {
+      "id": "d16",
+      "text": "In 2025, Linden recorded $62 million in capital expenditure."
+    },
+    {
+      "id": "d18",
+      "text": "Kestrel reported capital expenditure of $68 million in 2025."
+    },
+    {
+      "id": "d02",
+      "text": "Orchid reported revenue of $20 million in 2025."
+    },
+    {
+      "id": "d08",
+      "text": "In 2025, Orchid recorded $38 million in net income."
+    },
+    {
+      "id": "d41",
+      "text": "Kestrel reported operating cash flow of $137 million in 2024."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "query": "For Orchid in 2024, how much did customers buy?",
+      "target": "d01",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q02",
+      "query": "What was Orchid revenue in 2025?",
+      "target": "d02",
+      "category": "direct"
+    },
+    {
+      "id": "q03",
+      "query": "What was Linden revenue in 2024?",
+      "target": "d03",
+      "category": "direct"
+    },
+    {
+      "id": "q04",
+      "query": "Linden 2025: sales?",
+      "target": "d04",
+      "category": "alias"
+    },
+    {
+      "id": "q05",
+      "query": "Kestrel 2024: sales?",
+      "target": "d05",
+      "category": "alias"
+    },
+    {
+      "id": "q06",
+      "query": "For Kestrel in 2025, how much did customers buy?",
+      "target": "d06",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q07",
+      "query": "What was Orchid net income in 2024?",
+      "target": "d07",
+      "category": "direct"
+    },
+    {
+      "id": "q08",
+      "query": "Orchid 2025: profit after tax?",
+      "target": "d08",
+      "category": "alias"
+    },
+    {
+      "id": "q09",
+      "query": "Linden 2024: profit after tax?",
+      "target": "d09",
+      "category": "alias"
+    },
+    {
+      "id": "q10",
+      "query": "For Linden in 2025, what was earned after taxes?",
+      "target": "d10",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q11",
+      "query": "For Kestrel in 2024, what was earned after taxes?",
+      "target": "d11",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q12",
+      "query": "What was Kestrel net income in 2025?",
+      "target": "d12",
+      "category": "direct"
+    },
+    {
+      "id": "q13",
+      "query": "Orchid 2024: investment in equipment?",
+      "target": "d13",
+      "category": "alias"
+    },
+    {
+      "id": "q14",
+      "query": "For Orchid in 2025, how much went into new machinery?",
+      "target": "d14",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q15",
+      "query": "For Linden in 2024, how much went into new machinery?",
+      "target": "d15",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q16",
+      "query": "What was Linden capital expenditure in 2025?",
+      "target": "d16",
+      "category": "direct"
+    },
+    {
+      "id": "q17",
+      "query": "What was Kestrel capital expenditure in 2024?",
+      "target": "d17",
+      "category": "direct"
+    },
+    {
+      "id": "q18",
+      "query": "Kestrel 2025: investment in equipment?",
+      "target": "d18",
+      "category": "alias"
+    },
+    {
+      "id": "q19",
+      "query": "For Orchid in 2024, how much cash was distributed to investors?",
+      "target": "d19",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q20",
+      "query": "What was Orchid cash dividends in 2025?",
+      "target": "d20",
+      "category": "direct"
+    },
+    {
+      "id": "q21",
+      "query": "What was Linden cash dividends in 2024?",
+      "target": "d21",
+      "category": "direct"
+    },
+    {
+      "id": "q22",
+      "query": "Linden 2025: payouts to shareholders?",
+      "target": "d22",
+      "category": "alias"
+    },
+    {
+      "id": "q23",
+      "query": "Kestrel 2024: payouts to shareholders?",
+      "target": "d23",
+      "category": "alias"
+    },
+    {
+      "id": "q24",
+      "query": "For Kestrel in 2025, how much cash was distributed to investors?",
+      "target": "d24",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q25",
+      "query": "What was Orchid interest expense in 2024?",
+      "target": "d25",
+      "category": "direct"
+    },
+    {
+      "id": "q26",
+      "query": "Orchid 2025: borrowing costs?",
+      "target": "d26",
+      "category": "alias"
+    },
+    {
+      "id": "q27",
+      "query": "Linden 2024: borrowing costs?",
+      "target": "d27",
+      "category": "alias"
+    },
+    {
+      "id": "q28",
+      "query": "For Linden in 2025, what did debt financing cost?",
+      "target": "d28",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q29",
+      "query": "For Kestrel in 2024, what did debt financing cost?",
+      "target": "d29",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q30",
+      "query": "What was Kestrel interest expense in 2025?",
+      "target": "d30",
+      "category": "direct"
+    },
+    {
+      "id": "q31",
+      "query": "Orchid 2024: stock on hand?",
+      "target": "d31",
+      "category": "alias"
+    },
+    {
+      "id": "q32",
+      "query": "For Orchid in 2025, what was the value of unsold goods?",
+      "target": "d32",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q33",
+      "query": "For Linden in 2024, what was the value of unsold goods?",
+      "target": "d33",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q34",
+      "query": "What was Linden inventory in 2025?",
+      "target": "d34",
+      "category": "direct"
+    },
+    {
+      "id": "q35",
+      "query": "What was Kestrel inventory in 2024?",
+      "target": "d35",
+      "category": "direct"
+    },
+    {
+      "id": "q36",
+      "query": "Kestrel 2025: stock on hand?",
+      "target": "d36",
+      "category": "alias"
+    },
+    {
+      "id": "q37",
+      "query": "For Orchid in 2024, how much cash came from core operations?",
+      "target": "d37",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q38",
+      "query": "What was Orchid operating cash flow in 2025?",
+      "target": "d38",
+      "category": "direct"
+    },
+    {
+      "id": "q39",
+      "query": "What was Linden operating cash flow in 2024?",
+      "target": "d39",
+      "category": "direct"
+    },
+    {
+      "id": "q40",
+      "query": "Linden 2025: cash generated by operations?",
+      "target": "d40",
+      "category": "alias"
+    },
+    {
+      "id": "q41",
+      "query": "Kestrel 2024: cash generated by operations?",
+      "target": "d41",
+      "category": "alias"
+    },
+    {
+      "id": "q42",
+      "query": "For Kestrel in 2025, how much cash came from core operations?",
+      "target": "d42",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q43",
+      "query": "What was Orchid long-term debt in 2024?",
+      "target": "d43",
+      "category": "direct"
+    },
+    {
+      "id": "q44",
+      "query": "Orchid 2025: noncurrent borrowings?",
+      "target": "d44",
+      "category": "alias"
+    },
+    {
+      "id": "q45",
+      "query": "Linden 2024: noncurrent borrowings?",
+      "target": "d45",
+      "category": "alias"
+    },
+    {
+      "id": "q46",
+      "query": "For Linden in 2025, how much was owed beyond one year?",
+      "target": "d46",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q47",
+      "query": "For Kestrel in 2024, how much was owed beyond one year?",
+      "target": "d47",
+      "category": "paraphrase"
+    },
+    {
+      "id": "q48",
+      "query": "What was Kestrel long-term debt in 2025?",
+      "target": "d48",
+      "category": "direct"
+    },
+    {
+      "id": "n01",
+      "query": "Copper futures",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n02",
+      "query": "Airline passenger counts",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n03",
+      "query": "Solar panel shipments",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n04",
+      "query": "Carbon emissions",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n05",
+      "query": "Patent applications",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n06",
+      "query": "Workplace accidents",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n07",
+      "query": "Mortgage defaults",
+      "target": null,
+      "category": "absent"
+    },
+    {
+      "id": "n08",
+      "query": "Factory closures",
+      "target": null,
+      "category": "absent"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "torch": "2.10.0+cpu",
+  "threads": 4,
+  "model": "BAAI/bge-small-en-v1.5",
+  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "hashseed": "0",
+  "node": "v22.14.0",
+  "commit": "a2a39b0ea0f8f6dc24da15225a808d4fe7d077c7",
+  "sha256": {
+    "original-v1.json": "f8d2e729b2022df5df825a7cfa9c54e94693f6afc739ce97d8c4f09dfbc6f82d",
+    "contrast-v1.json": "34e401d61acdefc44724b314b5d03dbe3fbc0fd6322fc428e77a947e3215ce64"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "documents": [
+    {
+      "id": "d01",
+      "text": "Net profit totaled $18 million."
+    },
+    {
+      "id": "d02",
+      "text": "Dividends paid to investors reached $5 million."
+    },
+    {
+      "id": "d03",
+      "text": "Interest expense increased by 9%."
+    },
+    {
+      "id": "d04",
+      "text": "Staff departures totaled 350."
+    },
+    {
+      "id": "d05",
+      "text": "Capital expenditure on machinery reached $24 million."
+    },
+    {
+      "id": "d06",
+      "text": "Sales receipts totaled $85 million."
+    },
+    {
+      "id": "d07",
+      "text": "The company repaid loans with proceeds from asset disposals."
+    },
+    {
+      "id": "d08",
+      "text": "Operating margin fell to 12%."
+    },
+    {
+      "id": "d09",
+      "text": "Inventory levels stayed flat."
+    },
+    {
+      "id": "d10",
+      "text": "The research budget doubled."
+    },
+    {
+      "id": "d11",
+      "text": "European revenue rose by 6%."
+    },
+    {
+      "id": "d12",
+      "text": "Warehouse leases expire in March."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q01",
+      "query": "What did the business earn after expenses?",
+      "target": "d01",
+      "category": "original"
+    },
+    {
+      "id": "q02",
+      "query": "How much cash was returned to shareholders?",
+      "target": "d02",
+      "category": "original"
+    },
+    {
+      "id": "q03",
+      "query": "Did borrowing costs change?",
+      "target": "d03",
+      "category": "original"
+    },
+    {
+      "id": "q04",
+      "query": "How many employees left?",
+      "target": "d04",
+      "category": "original"
+    },
+    {
+      "id": "q05",
+      "query": "What was spent on equipment?",
+      "target": "d05",
+      "category": "original"
+    },
+    {
+      "id": "q06",
+      "query": "How much money came in from customers?",
+      "target": "d06",
+      "category": "original"
+    },
+    {
+      "id": "q07",
+      "query": "How did the company pay down debt?",
+      "target": "d07",
+      "category": "original"
+    },
+    {
+      "id": "q08",
+      "query": "Operating margin",
+      "target": "d08",
+      "category": "original"
+    },
+    {
+      "id": "q09",
+      "query": "Inventory levels",
+      "target": "d09",
+      "category": "original"
+    },
+    {
+      "id": "q10",
+      "query": "Research budget",
+      "target": "d10",
+      "category": "original"
+    },
+    {
+      "id": "q11",
+      "query": "European revenue",
+      "target": "d11",
+      "category": "original"
+    },
+    {
+      "id": "q12",
+      "query": "Warehouse leases",
+      "target": "d12",
+      "category": "original"
+    }
+  ]
+}

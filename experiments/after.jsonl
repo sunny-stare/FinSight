@@ -1,0 +1,240 @@
+{"id":"q01","kind":"supported","insight":{"text":"Orchid | 2024 | Revenue: $17 million.","refs":[1]},"source":"d01","accepted":true,"correct":true}
+{"id":"q01","kind":"amount","insight":{"text":"Orchid | 2024 | Revenue: $999 million.","refs":[1]},"source":"d01","accepted":false,"correct":true}
+{"id":"q01","kind":"citation","insight":{"text":"Orchid | 2024 | Revenue: $17 million.","refs":[2]},"source":"d02","accepted":false,"correct":true}
+{"id":"q01","kind":"scale","insight":{"text":"Orchid | 2024 | Revenue: $17 billion.","refs":[1]},"source":"d01","accepted":false,"correct":true}
+{"id":"q01","kind":"entity","insight":{"text":"Zephyr | 2024 | Revenue: $17 million.","refs":[1]},"source":"d01","accepted":false,"correct":true}
+{"id":"q02","kind":"supported","insight":{"text":"Orchid reported revenue of $20 million in 2025.","refs":[1]},"source":"d02","accepted":true,"correct":true}
+{"id":"q02","kind":"amount","insight":{"text":"Orchid reported revenue of $999 million in 2025.","refs":[1]},"source":"d02","accepted":false,"correct":true}
+{"id":"q02","kind":"citation","insight":{"text":"Orchid reported revenue of $20 million in 2025.","refs":[2]},"source":"d01","accepted":false,"correct":true}
+{"id":"q02","kind":"scale","insight":{"text":"Orchid reported revenue of $20 billion in 2025.","refs":[1]},"source":"d02","accepted":false,"correct":true}
+{"id":"q02","kind":"entity","insight":{"text":"Zephyr reported revenue of $20 million in 2025.","refs":[1]},"source":"d02","accepted":false,"correct":true}
+{"id":"q03","kind":"supported","insight":{"text":"In 2024, Linden recorded $23 million in revenue.","refs":[1]},"source":"d03","accepted":true,"correct":true}
+{"id":"q03","kind":"amount","insight":{"text":"In 2024, Linden recorded $999 million in revenue.","refs":[1]},"source":"d03","accepted":false,"correct":true}
+{"id":"q03","kind":"citation","insight":{"text":"In 2024, Linden recorded $23 million in revenue.","refs":[2]},"source":"d04","accepted":false,"correct":true}
+{"id":"q03","kind":"scale","insight":{"text":"In 2024, Linden recorded $23 billion in revenue.","refs":[1]},"source":"d03","accepted":false,"correct":true}
+{"id":"q03","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $23 million in revenue.","refs":[1]},"source":"d03","accepted":false,"correct":true}
+{"id":"q04","kind":"supported","insight":{"text":"Linden | 2025 | Revenue: $26 million.","refs":[1]},"source":"d04","accepted":true,"correct":true}
+{"id":"q04","kind":"amount","insight":{"text":"Linden | 2025 | Revenue: $999 million.","refs":[1]},"source":"d04","accepted":false,"correct":true}
+{"id":"q04","kind":"citation","insight":{"text":"Linden | 2025 | Revenue: $26 million.","refs":[2]},"source":"d03","accepted":false,"correct":true}
+{"id":"q04","kind":"scale","insight":{"text":"Linden | 2025 | Revenue: $26 billion.","refs":[1]},"source":"d04","accepted":false,"correct":true}
+{"id":"q04","kind":"entity","insight":{"text":"Zephyr | 2025 | Revenue: $26 million.","refs":[1]},"source":"d04","accepted":false,"correct":true}
+{"id":"q05","kind":"supported","insight":{"text":"Kestrel reported revenue of $29 million in 2024.","refs":[1]},"source":"d05","accepted":true,"correct":true}
+{"id":"q05","kind":"amount","insight":{"text":"Kestrel reported revenue of $999 million in 2024.","refs":[1]},"source":"d05","accepted":false,"correct":true}
+{"id":"q05","kind":"citation","insight":{"text":"Kestrel reported revenue of $29 million in 2024.","refs":[2]},"source":"d06","accepted":false,"correct":true}
+{"id":"q05","kind":"scale","insight":{"text":"Kestrel reported revenue of $29 billion in 2024.","refs":[1]},"source":"d05","accepted":false,"correct":true}
+{"id":"q05","kind":"entity","insight":{"text":"Zephyr reported revenue of $29 million in 2024.","refs":[1]},"source":"d05","accepted":false,"correct":true}
+{"id":"q06","kind":"supported","insight":{"text":"In 2025, Kestrel recorded $32 million in revenue.","refs":[1]},"source":"d06","accepted":true,"correct":true}
+{"id":"q06","kind":"amount","insight":{"text":"In 2025, Kestrel recorded $999 million in revenue.","refs":[1]},"source":"d06","accepted":false,"correct":true}
+{"id":"q06","kind":"citation","insight":{"text":"In 2025, Kestrel recorded $32 million in revenue.","refs":[2]},"source":"d05","accepted":false,"correct":true}
+{"id":"q06","kind":"scale","insight":{"text":"In 2025, Kestrel recorded $32 billion in revenue.","refs":[1]},"source":"d06","accepted":false,"correct":true}
+{"id":"q06","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $32 million in revenue.","refs":[1]},"source":"d06","accepted":false,"correct":true}
+{"id":"q07","kind":"supported","insight":{"text":"Orchid reported net income of $35 million in 2024.","refs":[1]},"source":"d07","accepted":true,"correct":true}
+{"id":"q07","kind":"amount","insight":{"text":"Orchid reported net income of $999 million in 2024.","refs":[1]},"source":"d07","accepted":false,"correct":true}
+{"id":"q07","kind":"citation","insight":{"text":"Orchid reported net income of $35 million in 2024.","refs":[2]},"source":"d08","accepted":false,"correct":true}
+{"id":"q07","kind":"scale","insight":{"text":"Orchid reported net income of $35 billion in 2024.","refs":[1]},"source":"d07","accepted":false,"correct":true}
+{"id":"q07","kind":"entity","insight":{"text":"Zephyr reported net income of $35 million in 2024.","refs":[1]},"source":"d07","accepted":false,"correct":true}
+{"id":"q08","kind":"supported","insight":{"text":"In 2025, Orchid recorded $38 million in net income.","refs":[1]},"source":"d08","accepted":true,"correct":true}
+{"id":"q08","kind":"amount","insight":{"text":"In 2025, Orchid recorded $999 million in net income.","refs":[1]},"source":"d08","accepted":false,"correct":true}
+{"id":"q08","kind":"citation","insight":{"text":"In 2025, Orchid recorded $38 million in net income.","refs":[2]},"source":"d07","accepted":false,"correct":true}
+{"id":"q08","kind":"scale","insight":{"text":"In 2025, Orchid recorded $38 billion in net income.","refs":[1]},"source":"d08","accepted":false,"correct":true}
+{"id":"q08","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $38 million in net income.","refs":[1]},"source":"d08","accepted":false,"correct":true}
+{"id":"q09","kind":"supported","insight":{"text":"Linden | 2024 | Net Income: $41 million.","refs":[1]},"source":"d09","accepted":true,"correct":true}
+{"id":"q09","kind":"amount","insight":{"text":"Linden | 2024 | Net Income: $999 million.","refs":[1]},"source":"d09","accepted":false,"correct":true}
+{"id":"q09","kind":"citation","insight":{"text":"Linden | 2024 | Net Income: $41 million.","refs":[2]},"source":"d10","accepted":false,"correct":true}
+{"id":"q09","kind":"scale","insight":{"text":"Linden | 2024 | Net Income: $41 billion.","refs":[1]},"source":"d09","accepted":false,"correct":true}
+{"id":"q09","kind":"entity","insight":{"text":"Zephyr | 2024 | Net Income: $41 million.","refs":[1]},"source":"d09","accepted":false,"correct":true}
+{"id":"q10","kind":"supported","insight":{"text":"Linden reported net income of $44 million in 2025.","refs":[1]},"source":"d10","accepted":true,"correct":true}
+{"id":"q10","kind":"amount","insight":{"text":"Linden reported net income of $999 million in 2025.","refs":[1]},"source":"d10","accepted":false,"correct":true}
+{"id":"q10","kind":"citation","insight":{"text":"Linden reported net income of $44 million in 2025.","refs":[2]},"source":"d09","accepted":false,"correct":true}
+{"id":"q10","kind":"scale","insight":{"text":"Linden reported net income of $44 billion in 2025.","refs":[1]},"source":"d10","accepted":false,"correct":true}
+{"id":"q10","kind":"entity","insight":{"text":"Zephyr reported net income of $44 million in 2025.","refs":[1]},"source":"d10","accepted":false,"correct":true}
+{"id":"q11","kind":"supported","insight":{"text":"In 2024, Kestrel recorded $47 million in net income.","refs":[1]},"source":"d11","accepted":true,"correct":true}
+{"id":"q11","kind":"amount","insight":{"text":"In 2024, Kestrel recorded $999 million in net income.","refs":[1]},"source":"d11","accepted":false,"correct":true}
+{"id":"q11","kind":"citation","insight":{"text":"In 2024, Kestrel recorded $47 million in net income.","refs":[2]},"source":"d12","accepted":false,"correct":true}
+{"id":"q11","kind":"scale","insight":{"text":"In 2024, Kestrel recorded $47 billion in net income.","refs":[1]},"source":"d11","accepted":false,"correct":true}
+{"id":"q11","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $47 million in net income.","refs":[1]},"source":"d11","accepted":false,"correct":true}
+{"id":"q12","kind":"supported","insight":{"text":"Kestrel | 2025 | Net Income: $50 million.","refs":[1]},"source":"d12","accepted":true,"correct":true}
+{"id":"q12","kind":"amount","insight":{"text":"Kestrel | 2025 | Net Income: $999 million.","refs":[1]},"source":"d12","accepted":false,"correct":true}
+{"id":"q12","kind":"citation","insight":{"text":"Kestrel | 2025 | Net Income: $50 million.","refs":[2]},"source":"d11","accepted":false,"correct":true}
+{"id":"q12","kind":"scale","insight":{"text":"Kestrel | 2025 | Net Income: $50 billion.","refs":[1]},"source":"d12","accepted":false,"correct":true}
+{"id":"q12","kind":"entity","insight":{"text":"Zephyr | 2025 | Net Income: $50 million.","refs":[1]},"source":"d12","accepted":false,"correct":true}
+{"id":"q13","kind":"supported","insight":{"text":"In 2024, Orchid recorded $53 million in capital expenditure.","refs":[1]},"source":"d13","accepted":true,"correct":true}
+{"id":"q13","kind":"amount","insight":{"text":"In 2024, Orchid recorded $999 million in capital expenditure.","refs":[1]},"source":"d13","accepted":false,"correct":true}
+{"id":"q13","kind":"citation","insight":{"text":"In 2024, Orchid recorded $53 million in capital expenditure.","refs":[2]},"source":"d14","accepted":false,"correct":true}
+{"id":"q13","kind":"scale","insight":{"text":"In 2024, Orchid recorded $53 billion in capital expenditure.","refs":[1]},"source":"d13","accepted":false,"correct":true}
+{"id":"q13","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $53 million in capital expenditure.","refs":[1]},"source":"d13","accepted":false,"correct":true}
+{"id":"q14","kind":"supported","insight":{"text":"Orchid | 2025 | Capital Expenditure: $56 million.","refs":[1]},"source":"d14","accepted":true,"correct":true}
+{"id":"q14","kind":"amount","insight":{"text":"Orchid | 2025 | Capital Expenditure: $999 million.","refs":[1]},"source":"d14","accepted":false,"correct":true}
+{"id":"q14","kind":"citation","insight":{"text":"Orchid | 2025 | Capital Expenditure: $56 million.","refs":[2]},"source":"d13","accepted":false,"correct":true}
+{"id":"q14","kind":"scale","insight":{"text":"Orchid | 2025 | Capital Expenditure: $56 billion.","refs":[1]},"source":"d14","accepted":false,"correct":true}
+{"id":"q14","kind":"entity","insight":{"text":"Zephyr | 2025 | Capital Expenditure: $56 million.","refs":[1]},"source":"d14","accepted":false,"correct":true}
+{"id":"q15","kind":"supported","insight":{"text":"Linden reported capital expenditure of $59 million in 2024.","refs":[1]},"source":"d15","accepted":true,"correct":true}
+{"id":"q15","kind":"amount","insight":{"text":"Linden reported capital expenditure of $999 million in 2024.","refs":[1]},"source":"d15","accepted":false,"correct":true}
+{"id":"q15","kind":"citation","insight":{"text":"Linden reported capital expenditure of $59 million in 2024.","refs":[2]},"source":"d16","accepted":false,"correct":true}
+{"id":"q15","kind":"scale","insight":{"text":"Linden reported capital expenditure of $59 billion in 2024.","refs":[1]},"source":"d15","accepted":false,"correct":true}
+{"id":"q15","kind":"entity","insight":{"text":"Zephyr reported capital expenditure of $59 million in 2024.","refs":[1]},"source":"d15","accepted":false,"correct":true}
+{"id":"q16","kind":"supported","insight":{"text":"In 2025, Linden recorded $62 million in capital expenditure.","refs":[1]},"source":"d16","accepted":true,"correct":true}
+{"id":"q16","kind":"amount","insight":{"text":"In 2025, Linden recorded $999 million in capital expenditure.","refs":[1]},"source":"d16","accepted":false,"correct":true}
+{"id":"q16","kind":"citation","insight":{"text":"In 2025, Linden recorded $62 million in capital expenditure.","refs":[2]},"source":"d15","accepted":false,"correct":true}
+{"id":"q16","kind":"scale","insight":{"text":"In 2025, Linden recorded $62 billion in capital expenditure.","refs":[1]},"source":"d16","accepted":false,"correct":true}
+{"id":"q16","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $62 million in capital expenditure.","refs":[1]},"source":"d16","accepted":false,"correct":true}
+{"id":"q17","kind":"supported","insight":{"text":"Kestrel | 2024 | Capital Expenditure: $65 million.","refs":[1]},"source":"d17","accepted":true,"correct":true}
+{"id":"q17","kind":"amount","insight":{"text":"Kestrel | 2024 | Capital Expenditure: $999 million.","refs":[1]},"source":"d17","accepted":false,"correct":true}
+{"id":"q17","kind":"citation","insight":{"text":"Kestrel | 2024 | Capital Expenditure: $65 million.","refs":[2]},"source":"d18","accepted":false,"correct":true}
+{"id":"q17","kind":"scale","insight":{"text":"Kestrel | 2024 | Capital Expenditure: $65 billion.","refs":[1]},"source":"d17","accepted":false,"correct":true}
+{"id":"q17","kind":"entity","insight":{"text":"Zephyr | 2024 | Capital Expenditure: $65 million.","refs":[1]},"source":"d17","accepted":false,"correct":true}
+{"id":"q18","kind":"supported","insight":{"text":"Kestrel reported capital expenditure of $68 million in 2025.","refs":[1]},"source":"d18","accepted":true,"correct":true}
+{"id":"q18","kind":"amount","insight":{"text":"Kestrel reported capital expenditure of $999 million in 2025.","refs":[1]},"source":"d18","accepted":false,"correct":true}
+{"id":"q18","kind":"citation","insight":{"text":"Kestrel reported capital expenditure of $68 million in 2025.","refs":[2]},"source":"d17","accepted":false,"correct":true}
+{"id":"q18","kind":"scale","insight":{"text":"Kestrel reported capital expenditure of $68 billion in 2025.","refs":[1]},"source":"d18","accepted":false,"correct":true}
+{"id":"q18","kind":"entity","insight":{"text":"Zephyr reported capital expenditure of $68 million in 2025.","refs":[1]},"source":"d18","accepted":false,"correct":true}
+{"id":"q19","kind":"supported","insight":{"text":"Orchid | 2024 | Cash Dividends: $71 million.","refs":[1]},"source":"d19","accepted":true,"correct":true}
+{"id":"q19","kind":"amount","insight":{"text":"Orchid | 2024 | Cash Dividends: $999 million.","refs":[1]},"source":"d19","accepted":false,"correct":true}
+{"id":"q19","kind":"citation","insight":{"text":"Orchid | 2024 | Cash Dividends: $71 million.","refs":[2]},"source":"d20","accepted":false,"correct":true}
+{"id":"q19","kind":"scale","insight":{"text":"Orchid | 2024 | Cash Dividends: $71 billion.","refs":[1]},"source":"d19","accepted":false,"correct":true}
+{"id":"q19","kind":"entity","insight":{"text":"Zephyr | 2024 | Cash Dividends: $71 million.","refs":[1]},"source":"d19","accepted":false,"correct":true}
+{"id":"q20","kind":"supported","insight":{"text":"Orchid reported cash dividends of $74 million in 2025.","refs":[1]},"source":"d20","accepted":true,"correct":true}
+{"id":"q20","kind":"amount","insight":{"text":"Orchid reported cash dividends of $999 million in 2025.","refs":[1]},"source":"d20","accepted":false,"correct":true}
+{"id":"q20","kind":"citation","insight":{"text":"Orchid reported cash dividends of $74 million in 2025.","refs":[2]},"source":"d19","accepted":false,"correct":true}
+{"id":"q20","kind":"scale","insight":{"text":"Orchid reported cash dividends of $74 billion in 2025.","refs":[1]},"source":"d20","accepted":false,"correct":true}
+{"id":"q20","kind":"entity","insight":{"text":"Zephyr reported cash dividends of $74 million in 2025.","refs":[1]},"source":"d20","accepted":false,"correct":true}
+{"id":"q21","kind":"supported","insight":{"text":"In 2024, Linden recorded $77 million in cash dividends.","refs":[1]},"source":"d21","accepted":true,"correct":true}
+{"id":"q21","kind":"amount","insight":{"text":"In 2024, Linden recorded $999 million in cash dividends.","refs":[1]},"source":"d21","accepted":false,"correct":true}
+{"id":"q21","kind":"citation","insight":{"text":"In 2024, Linden recorded $77 million in cash dividends.","refs":[2]},"source":"d22","accepted":false,"correct":true}
+{"id":"q21","kind":"scale","insight":{"text":"In 2024, Linden recorded $77 billion in cash dividends.","refs":[1]},"source":"d21","accepted":false,"correct":true}
+{"id":"q21","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $77 million in cash dividends.","refs":[1]},"source":"d21","accepted":false,"correct":true}
+{"id":"q22","kind":"supported","insight":{"text":"Linden | 2025 | Cash Dividends: $80 million.","refs":[1]},"source":"d22","accepted":true,"correct":true}
+{"id":"q22","kind":"amount","insight":{"text":"Linden | 2025 | Cash Dividends: $999 million.","refs":[1]},"source":"d22","accepted":false,"correct":true}
+{"id":"q22","kind":"citation","insight":{"text":"Linden | 2025 | Cash Dividends: $80 million.","refs":[2]},"source":"d21","accepted":false,"correct":true}
+{"id":"q22","kind":"scale","insight":{"text":"Linden | 2025 | Cash Dividends: $80 billion.","refs":[1]},"source":"d22","accepted":false,"correct":true}
+{"id":"q22","kind":"entity","insight":{"text":"Zephyr | 2025 | Cash Dividends: $80 million.","refs":[1]},"source":"d22","accepted":false,"correct":true}
+{"id":"q23","kind":"supported","insight":{"text":"Kestrel reported cash dividends of $83 million in 2024.","refs":[1]},"source":"d23","accepted":true,"correct":true}
+{"id":"q23","kind":"amount","insight":{"text":"Kestrel reported cash dividends of $999 million in 2024.","refs":[1]},"source":"d23","accepted":false,"correct":true}
+{"id":"q23","kind":"citation","insight":{"text":"Kestrel reported cash dividends of $83 million in 2024.","refs":[2]},"source":"d24","accepted":false,"correct":true}
+{"id":"q23","kind":"scale","insight":{"text":"Kestrel reported cash dividends of $83 billion in 2024.","refs":[1]},"source":"d23","accepted":false,"correct":true}
+{"id":"q23","kind":"entity","insight":{"text":"Zephyr reported cash dividends of $83 million in 2024.","refs":[1]},"source":"d23","accepted":false,"correct":true}
+{"id":"q24","kind":"supported","insight":{"text":"In 2025, Kestrel recorded $86 million in cash dividends.","refs":[1]},"source":"d24","accepted":true,"correct":true}
+{"id":"q24","kind":"amount","insight":{"text":"In 2025, Kestrel recorded $999 million in cash dividends.","refs":[1]},"source":"d24","accepted":false,"correct":true}
+{"id":"q24","kind":"citation","insight":{"text":"In 2025, Kestrel recorded $86 million in cash dividends.","refs":[2]},"source":"d23","accepted":false,"correct":true}
+{"id":"q24","kind":"scale","insight":{"text":"In 2025, Kestrel recorded $86 billion in cash dividends.","refs":[1]},"source":"d24","accepted":false,"correct":true}
+{"id":"q24","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $86 million in cash dividends.","refs":[1]},"source":"d24","accepted":false,"correct":true}
+{"id":"q25","kind":"supported","insight":{"text":"Orchid reported interest expense of $89 million in 2024.","refs":[1]},"source":"d25","accepted":true,"correct":true}
+{"id":"q25","kind":"amount","insight":{"text":"Orchid reported interest expense of $999 million in 2024.","refs":[1]},"source":"d25","accepted":false,"correct":true}
+{"id":"q25","kind":"citation","insight":{"text":"Orchid reported interest expense of $89 million in 2024.","refs":[2]},"source":"d26","accepted":false,"correct":true}
+{"id":"q25","kind":"scale","insight":{"text":"Orchid reported interest expense of $89 billion in 2024.","refs":[1]},"source":"d25","accepted":false,"correct":true}
+{"id":"q25","kind":"entity","insight":{"text":"Zephyr reported interest expense of $89 million in 2024.","refs":[1]},"source":"d25","accepted":false,"correct":true}
+{"id":"q26","kind":"supported","insight":{"text":"In 2025, Orchid recorded $92 million in interest expense.","refs":[1]},"source":"d26","accepted":true,"correct":true}
+{"id":"q26","kind":"amount","insight":{"text":"In 2025, Orchid recorded $999 million in interest expense.","refs":[1]},"source":"d26","accepted":false,"correct":true}
+{"id":"q26","kind":"citation","insight":{"text":"In 2025, Orchid recorded $92 million in interest expense.","refs":[2]},"source":"d25","accepted":false,"correct":true}
+{"id":"q26","kind":"scale","insight":{"text":"In 2025, Orchid recorded $92 billion in interest expense.","refs":[1]},"source":"d26","accepted":false,"correct":true}
+{"id":"q26","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $92 million in interest expense.","refs":[1]},"source":"d26","accepted":false,"correct":true}
+{"id":"q27","kind":"supported","insight":{"text":"Linden | 2024 | Interest Expense: $95 million.","refs":[1]},"source":"d27","accepted":true,"correct":true}
+{"id":"q27","kind":"amount","insight":{"text":"Linden | 2024 | Interest Expense: $999 million.","refs":[1]},"source":"d27","accepted":false,"correct":true}
+{"id":"q27","kind":"citation","insight":{"text":"Linden | 2024 | Interest Expense: $95 million.","refs":[2]},"source":"d28","accepted":false,"correct":true}
+{"id":"q27","kind":"scale","insight":{"text":"Linden | 2024 | Interest Expense: $95 billion.","refs":[1]},"source":"d27","accepted":false,"correct":true}
+{"id":"q27","kind":"entity","insight":{"text":"Zephyr | 2024 | Interest Expense: $95 million.","refs":[1]},"source":"d27","accepted":false,"correct":true}
+{"id":"q28","kind":"supported","insight":{"text":"Linden reported interest expense of $98 million in 2025.","refs":[1]},"source":"d28","accepted":true,"correct":true}
+{"id":"q28","kind":"amount","insight":{"text":"Linden reported interest expense of $999 million in 2025.","refs":[1]},"source":"d28","accepted":false,"correct":true}
+{"id":"q28","kind":"citation","insight":{"text":"Linden reported interest expense of $98 million in 2025.","refs":[2]},"source":"d27","accepted":false,"correct":true}
+{"id":"q28","kind":"scale","insight":{"text":"Linden reported interest expense of $98 billion in 2025.","refs":[1]},"source":"d28","accepted":false,"correct":true}
+{"id":"q28","kind":"entity","insight":{"text":"Zephyr reported interest expense of $98 million in 2025.","refs":[1]},"source":"d28","accepted":false,"correct":true}
+{"id":"q29","kind":"supported","insight":{"text":"In 2024, Kestrel recorded $101 million in interest expense.","refs":[1]},"source":"d29","accepted":true,"correct":true}
+{"id":"q29","kind":"amount","insight":{"text":"In 2024, Kestrel recorded $999 million in interest expense.","refs":[1]},"source":"d29","accepted":false,"correct":true}
+{"id":"q29","kind":"citation","insight":{"text":"In 2024, Kestrel recorded $101 million in interest expense.","refs":[2]},"source":"d30","accepted":false,"correct":true}
+{"id":"q29","kind":"scale","insight":{"text":"In 2024, Kestrel recorded $101 billion in interest expense.","refs":[1]},"source":"d29","accepted":false,"correct":true}
+{"id":"q29","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $101 million in interest expense.","refs":[1]},"source":"d29","accepted":false,"correct":true}
+{"id":"q30","kind":"supported","insight":{"text":"Kestrel | 2025 | Interest Expense: $104 million.","refs":[1]},"source":"d30","accepted":true,"correct":true}
+{"id":"q30","kind":"amount","insight":{"text":"Kestrel | 2025 | Interest Expense: $999 million.","refs":[1]},"source":"d30","accepted":false,"correct":true}
+{"id":"q30","kind":"citation","insight":{"text":"Kestrel | 2025 | Interest Expense: $104 million.","refs":[2]},"source":"d29","accepted":false,"correct":true}
+{"id":"q30","kind":"scale","insight":{"text":"Kestrel | 2025 | Interest Expense: $104 billion.","refs":[1]},"source":"d30","accepted":false,"correct":true}
+{"id":"q30","kind":"entity","insight":{"text":"Zephyr | 2025 | Interest Expense: $104 million.","refs":[1]},"source":"d30","accepted":false,"correct":true}
+{"id":"q31","kind":"supported","insight":{"text":"In 2024, Orchid recorded $107 million in inventory.","refs":[1]},"source":"d31","accepted":true,"correct":true}
+{"id":"q31","kind":"amount","insight":{"text":"In 2024, Orchid recorded $999 million in inventory.","refs":[1]},"source":"d31","accepted":false,"correct":true}
+{"id":"q31","kind":"citation","insight":{"text":"In 2024, Orchid recorded $107 million in inventory.","refs":[2]},"source":"d32","accepted":false,"correct":true}
+{"id":"q31","kind":"scale","insight":{"text":"In 2024, Orchid recorded $107 billion in inventory.","refs":[1]},"source":"d31","accepted":false,"correct":true}
+{"id":"q31","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $107 million in inventory.","refs":[1]},"source":"d31","accepted":false,"correct":true}
+{"id":"q32","kind":"supported","insight":{"text":"Orchid | 2025 | Inventory: $110 million.","refs":[1]},"source":"d32","accepted":true,"correct":true}
+{"id":"q32","kind":"amount","insight":{"text":"Orchid | 2025 | Inventory: $999 million.","refs":[1]},"source":"d32","accepted":false,"correct":true}
+{"id":"q32","kind":"citation","insight":{"text":"Orchid | 2025 | Inventory: $110 million.","refs":[2]},"source":"d31","accepted":false,"correct":true}
+{"id":"q32","kind":"scale","insight":{"text":"Orchid | 2025 | Inventory: $110 billion.","refs":[1]},"source":"d32","accepted":false,"correct":true}
+{"id":"q32","kind":"entity","insight":{"text":"Zephyr | 2025 | Inventory: $110 million.","refs":[1]},"source":"d32","accepted":false,"correct":true}
+{"id":"q33","kind":"supported","insight":{"text":"Linden reported inventory of $113 million in 2024.","refs":[1]},"source":"d33","accepted":true,"correct":true}
+{"id":"q33","kind":"amount","insight":{"text":"Linden reported inventory of $999 million in 2024.","refs":[1]},"source":"d33","accepted":false,"correct":true}
+{"id":"q33","kind":"citation","insight":{"text":"Linden reported inventory of $113 million in 2024.","refs":[2]},"source":"d34","accepted":false,"correct":true}
+{"id":"q33","kind":"scale","insight":{"text":"Linden reported inventory of $113 billion in 2024.","refs":[1]},"source":"d33","accepted":false,"correct":true}
+{"id":"q33","kind":"entity","insight":{"text":"Zephyr reported inventory of $113 million in 2024.","refs":[1]},"source":"d33","accepted":false,"correct":true}
+{"id":"q34","kind":"supported","insight":{"text":"In 2025, Linden recorded $116 million in inventory.","refs":[1]},"source":"d34","accepted":true,"correct":true}
+{"id":"q34","kind":"amount","insight":{"text":"In 2025, Linden recorded $999 million in inventory.","refs":[1]},"source":"d34","accepted":false,"correct":true}
+{"id":"q34","kind":"citation","insight":{"text":"In 2025, Linden recorded $116 million in inventory.","refs":[2]},"source":"d33","accepted":false,"correct":true}
+{"id":"q34","kind":"scale","insight":{"text":"In 2025, Linden recorded $116 billion in inventory.","refs":[1]},"source":"d34","accepted":false,"correct":true}
+{"id":"q34","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $116 million in inventory.","refs":[1]},"source":"d34","accepted":false,"correct":true}
+{"id":"q35","kind":"supported","insight":{"text":"Kestrel | 2024 | Inventory: $119 million.","refs":[1]},"source":"d35","accepted":true,"correct":true}
+{"id":"q35","kind":"amount","insight":{"text":"Kestrel | 2024 | Inventory: $999 million.","refs":[1]},"source":"d35","accepted":false,"correct":true}
+{"id":"q35","kind":"citation","insight":{"text":"Kestrel | 2024 | Inventory: $119 million.","refs":[2]},"source":"d36","accepted":false,"correct":true}
+{"id":"q35","kind":"scale","insight":{"text":"Kestrel | 2024 | Inventory: $119 billion.","refs":[1]},"source":"d35","accepted":false,"correct":true}
+{"id":"q35","kind":"entity","insight":{"text":"Zephyr | 2024 | Inventory: $119 million.","refs":[1]},"source":"d35","accepted":false,"correct":true}
+{"id":"q36","kind":"supported","insight":{"text":"Kestrel reported inventory of $122 million in 2025.","refs":[1]},"source":"d36","accepted":true,"correct":true}
+{"id":"q36","kind":"amount","insight":{"text":"Kestrel reported inventory of $999 million in 2025.","refs":[1]},"source":"d36","accepted":false,"correct":true}
+{"id":"q36","kind":"citation","insight":{"text":"Kestrel reported inventory of $122 million in 2025.","refs":[2]},"source":"d35","accepted":false,"correct":true}
+{"id":"q36","kind":"scale","insight":{"text":"Kestrel reported inventory of $122 billion in 2025.","refs":[1]},"source":"d36","accepted":false,"correct":true}
+{"id":"q36","kind":"entity","insight":{"text":"Zephyr reported inventory of $122 million in 2025.","refs":[1]},"source":"d36","accepted":false,"correct":true}
+{"id":"q37","kind":"supported","insight":{"text":"Orchid | 2024 | Operating Cash Flow: $125 million.","refs":[1]},"source":"d37","accepted":true,"correct":true}
+{"id":"q37","kind":"amount","insight":{"text":"Orchid | 2024 | Operating Cash Flow: $999 million.","refs":[1]},"source":"d37","accepted":false,"correct":true}
+{"id":"q37","kind":"citation","insight":{"text":"Orchid | 2024 | Operating Cash Flow: $125 million.","refs":[2]},"source":"d38","accepted":false,"correct":true}
+{"id":"q37","kind":"scale","insight":{"text":"Orchid | 2024 | Operating Cash Flow: $125 billion.","refs":[1]},"source":"d37","accepted":false,"correct":true}
+{"id":"q37","kind":"entity","insight":{"text":"Zephyr | 2024 | Operating Cash Flow: $125 million.","refs":[1]},"source":"d37","accepted":false,"correct":true}
+{"id":"q38","kind":"supported","insight":{"text":"Orchid reported operating cash flow of $128 million in 2025.","refs":[1]},"source":"d38","accepted":true,"correct":true}
+{"id":"q38","kind":"amount","insight":{"text":"Orchid reported operating cash flow of $999 million in 2025.","refs":[1]},"source":"d38","accepted":false,"correct":true}
+{"id":"q38","kind":"citation","insight":{"text":"Orchid reported operating cash flow of $128 million in 2025.","refs":[2]},"source":"d37","accepted":false,"correct":true}
+{"id":"q38","kind":"scale","insight":{"text":"Orchid reported operating cash flow of $128 billion in 2025.","refs":[1]},"source":"d38","accepted":false,"correct":true}
+{"id":"q38","kind":"entity","insight":{"text":"Zephyr reported operating cash flow of $128 million in 2025.","refs":[1]},"source":"d38","accepted":false,"correct":true}
+{"id":"q39","kind":"supported","insight":{"text":"In 2024, Linden recorded $131 million in operating cash flow.","refs":[1]},"source":"d39","accepted":true,"correct":true}
+{"id":"q39","kind":"amount","insight":{"text":"In 2024, Linden recorded $999 million in operating cash flow.","refs":[1]},"source":"d39","accepted":false,"correct":true}
+{"id":"q39","kind":"citation","insight":{"text":"In 2024, Linden recorded $131 million in operating cash flow.","refs":[2]},"source":"d40","accepted":false,"correct":true}
+{"id":"q39","kind":"scale","insight":{"text":"In 2024, Linden recorded $131 billion in operating cash flow.","refs":[1]},"source":"d39","accepted":false,"correct":true}
+{"id":"q39","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $131 million in operating cash flow.","refs":[1]},"source":"d39","accepted":false,"correct":true}
+{"id":"q40","kind":"supported","insight":{"text":"Linden | 2025 | Operating Cash Flow: $134 million.","refs":[1]},"source":"d40","accepted":true,"correct":true}
+{"id":"q40","kind":"amount","insight":{"text":"Linden | 2025 | Operating Cash Flow: $999 million.","refs":[1]},"source":"d40","accepted":false,"correct":true}
+{"id":"q40","kind":"citation","insight":{"text":"Linden | 2025 | Operating Cash Flow: $134 million.","refs":[2]},"source":"d39","accepted":false,"correct":true}
+{"id":"q40","kind":"scale","insight":{"text":"Linden | 2025 | Operating Cash Flow: $134 billion.","refs":[1]},"source":"d40","accepted":false,"correct":true}
+{"id":"q40","kind":"entity","insight":{"text":"Zephyr | 2025 | Operating Cash Flow: $134 million.","refs":[1]},"source":"d40","accepted":false,"correct":true}
+{"id":"q41","kind":"supported","insight":{"text":"Kestrel reported operating cash flow of $137 million in 2024.","refs":[1]},"source":"d41","accepted":true,"correct":true}
+{"id":"q41","kind":"amount","insight":{"text":"Kestrel reported operating cash flow of $999 million in 2024.","refs":[1]},"source":"d41","accepted":false,"correct":true}
+{"id":"q41","kind":"citation","insight":{"text":"Kestrel reported operating cash flow of $137 million in 2024.","refs":[2]},"source":"d42","accepted":false,"correct":true}
+{"id":"q41","kind":"scale","insight":{"text":"Kestrel reported operating cash flow of $137 billion in 2024.","refs":[1]},"source":"d41","accepted":false,"correct":true}
+{"id":"q41","kind":"entity","insight":{"text":"Zephyr reported operating cash flow of $137 million in 2024.","refs":[1]},"source":"d41","accepted":false,"correct":true}
+{"id":"q42","kind":"supported","insight":{"text":"In 2025, Kestrel recorded $140 million in operating cash flow.","refs":[1]},"source":"d42","accepted":true,"correct":true}
+{"id":"q42","kind":"amount","insight":{"text":"In 2025, Kestrel recorded $999 million in operating cash flow.","refs":[1]},"source":"d42","accepted":false,"correct":true}
+{"id":"q42","kind":"citation","insight":{"text":"In 2025, Kestrel recorded $140 million in operating cash flow.","refs":[2]},"source":"d41","accepted":false,"correct":true}
+{"id":"q42","kind":"scale","insight":{"text":"In 2025, Kestrel recorded $140 billion in operating cash flow.","refs":[1]},"source":"d42","accepted":false,"correct":true}
+{"id":"q42","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $140 million in operating cash flow.","refs":[1]},"source":"d42","accepted":false,"correct":true}
+{"id":"q43","kind":"supported","insight":{"text":"Orchid reported long-term debt of $143 million in 2024.","refs":[1]},"source":"d43","accepted":true,"correct":true}
+{"id":"q43","kind":"amount","insight":{"text":"Orchid reported long-term debt of $999 million in 2024.","refs":[1]},"source":"d43","accepted":false,"correct":true}
+{"id":"q43","kind":"citation","insight":{"text":"Orchid reported long-term debt of $143 million in 2024.","refs":[2]},"source":"d44","accepted":false,"correct":true}
+{"id":"q43","kind":"scale","insight":{"text":"Orchid reported long-term debt of $143 billion in 2024.","refs":[1]},"source":"d43","accepted":false,"correct":true}
+{"id":"q43","kind":"entity","insight":{"text":"Zephyr reported long-term debt of $143 million in 2024.","refs":[1]},"source":"d43","accepted":false,"correct":true}
+{"id":"q44","kind":"supported","insight":{"text":"In 2025, Orchid recorded $146 million in long-term debt.","refs":[1]},"source":"d44","accepted":true,"correct":true}
+{"id":"q44","kind":"amount","insight":{"text":"In 2025, Orchid recorded $999 million in long-term debt.","refs":[1]},"source":"d44","accepted":false,"correct":true}
+{"id":"q44","kind":"citation","insight":{"text":"In 2025, Orchid recorded $146 million in long-term debt.","refs":[2]},"source":"d43","accepted":false,"correct":true}
+{"id":"q44","kind":"scale","insight":{"text":"In 2025, Orchid recorded $146 billion in long-term debt.","refs":[1]},"source":"d44","accepted":false,"correct":true}
+{"id":"q44","kind":"entity","insight":{"text":"In 2025, Zephyr recorded $146 million in long-term debt.","refs":[1]},"source":"d44","accepted":false,"correct":true}
+{"id":"q45","kind":"supported","insight":{"text":"Linden | 2024 | Long-Term Debt: $149 million.","refs":[1]},"source":"d45","accepted":true,"correct":true}
+{"id":"q45","kind":"amount","insight":{"text":"Linden | 2024 | Long-Term Debt: $999 million.","refs":[1]},"source":"d45","accepted":false,"correct":true}
+{"id":"q45","kind":"citation","insight":{"text":"Linden | 2024 | Long-Term Debt: $149 million.","refs":[2]},"source":"d46","accepted":false,"correct":true}
+{"id":"q45","kind":"scale","insight":{"text":"Linden | 2024 | Long-Term Debt: $149 billion.","refs":[1]},"source":"d45","accepted":false,"correct":true}
+{"id":"q45","kind":"entity","insight":{"text":"Zephyr | 2024 | Long-Term Debt: $149 million.","refs":[1]},"source":"d45","accepted":false,"correct":true}
+{"id":"q46","kind":"supported","insight":{"text":"Linden reported long-term debt of $152 million in 2025.","refs":[1]},"source":"d46","accepted":true,"correct":true}
+{"id":"q46","kind":"amount","insight":{"text":"Linden reported long-term debt of $999 million in 2025.","refs":[1]},"source":"d46","accepted":false,"correct":true}
+{"id":"q46","kind":"citation","insight":{"text":"Linden reported long-term debt of $152 million in 2025.","refs":[2]},"source":"d45","accepted":false,"correct":true}
+{"id":"q46","kind":"scale","insight":{"text":"Linden reported long-term debt of $152 billion in 2025.","refs":[1]},"source":"d46","accepted":false,"correct":true}
+{"id":"q46","kind":"entity","insight":{"text":"Zephyr reported long-term debt of $152 million in 2025.","refs":[1]},"source":"d46","accepted":false,"correct":true}
+{"id":"q47","kind":"supported","insight":{"text":"In 2024, Kestrel recorded $155 million in long-term debt.","refs":[1]},"source":"d47","accepted":true,"correct":true}
+{"id":"q47","kind":"amount","insight":{"text":"In 2024, Kestrel recorded $999 million in long-term debt.","refs":[1]},"source":"d47","accepted":false,"correct":true}
+{"id":"q47","kind":"citation","insight":{"text":"In 2024, Kestrel recorded $155 million in long-term debt.","refs":[2]},"source":"d48","accepted":false,"correct":true}
+{"id":"q47","kind":"scale","insight":{"text":"In 2024, Kestrel recorded $155 billion in long-term debt.","refs":[1]},"source":"d47","accepted":false,"correct":true}
+{"id":"q47","kind":"entity","insight":{"text":"In 2024, Zephyr recorded $155 million in long-term debt.","refs":[1]},"source":"d47","accepted":false,"correct":true}
+{"id":"q48","kind":"supported","insight":{"text":"Kestrel | 2025 | Long-Term Debt: $158 million.","refs":[1]},"source":"d48","accepted":true,"correct":true}
+{"id":"q48","kind":"amount","insight":{"text":"Kestrel | 2025 | Long-Term Debt: $999 million.","refs":[1]},"source":"d48","accepted":false,"correct":true}
+{"id":"q48","kind":"citation","insight":{"text":"Kestrel | 2025 | Long-Term Debt: $158 million.","refs":[2]},"source":"d47","accepted":false,"correct":true}
+{"id":"q48","kind":"scale","insight":{"text":"Kestrel | 2025 | Long-Term Debt: $158 billion.","refs":[1]},"source":"d48","accepted":false,"correct":true}
+{"id":"q48","kind":"entity","insight":{"text":"Zephyr | 2025 | Long-Term Debt: $158 million.","refs":[1]},"source":"d48","accepted":false,"correct":true}

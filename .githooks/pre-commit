@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+git diff --cached --check
+node scripts/check-index.js
